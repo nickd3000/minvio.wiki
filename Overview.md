@@ -1,4 +1,4 @@
-Minvio is a small library for Java that provides a very easy way to quickly sketch out graphical applications.
+**Minvio** reduces the overhead of creating a graphical window and update loop down to a few lines of code. It is perfect for sketching out ideas, prototyping, creating computational art and anything else where you want to easily get up and running with java graphics and input.
 
 ### BasicDisplay
 The core of Minvio is the BasicDisplay class, creating an instance of this causes a window to be created and exposes drawing and input functionality.
