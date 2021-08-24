@@ -78,6 +78,8 @@ And the height:
 
 ***
 
+## close()
+
 ![](https://github.com/nickd3000/minvio/blob/master/docs/wiki/close.png)
 
 Close the application.
@@ -85,6 +87,8 @@ Close the application.
     bd.close();
 
 ***
+
+## repaint()
 
 ![](https://github.com/nickd3000/minvio/blob/master/docs/wiki/repaint.png)
 
