@@ -1,3 +1,7 @@
+# Section 1
+
+# Section 2
+
 ## drawText()
 
 ![](https://github.com/nickd3000/minvio/blob/master/docs/wiki/drawText.png)
