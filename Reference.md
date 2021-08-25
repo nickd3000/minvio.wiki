@@ -1,6 +1,24 @@
-# Section 1
+# Color
 
-# Section 2
+***
+## getDistinctColor()
+
+getDistinctColor() is a convenience utility to generate a set of colours that are different from each other - for example if you were drawing a graph that needed some different colours, you could obtain them from this function.
+
+![Image Minvio example CubeWave](https://github.com/nickd3000/minvio/blob/master/docs/wiki/getDistinctColor.png)
+
+    bd.setDrawColor(bd.getDistinctColor(1, 1));
+    bd.drawFilledRect(50, 50, 50, 100);
+
+    bd.setDrawColor(bd.getDistinctColor(16, 0.2));
+    bd.drawFilledRect(100, 50, 50, 100);
+
+
+# Drawing Primitives
+
+
+# Text & Font
+
 
 ## drawText()
 
@@ -45,18 +63,6 @@ You could write something like this to output all the font names to the java ter
         System.out.println(font);
     }
 
-***
-## getDistinctColor()
-
-getDistinctColor() is a convenience utility to generate a set of colours that are different from each other - for example if you were drawing a graph that needed some different colours, you could obtain them from this function.
-
-![Image Minvio example CubeWave](https://github.com/nickd3000/minvio/blob/master/docs/wiki/getDistinctColor.png)
-
-    bd.setDrawColor(bd.getDistinctColor(1, 1));
-    bd.drawFilledRect(50, 50, 50, 100);
-
-    bd.setDrawColor(bd.getDistinctColor(16, 0.2));
-    bd.drawFilledRect(100, 50, 50, 100);
 
 ***
 
