@@ -36,10 +36,34 @@ And the height:
 
 ***
 
+
+### close()
+
+![](https://github.com/nickd3000/minvio/blob/master/docs/wiki/close.png)
+
+Close the application.
+
+    bd.close();
+
+***
+
+### repaint()
+
+![](https://github.com/nickd3000/minvio/blob/master/docs/wiki/repaint.png)
+
+Repaint causes anything drawn this frame to be updated and made visible. The FPS parameter controls how long to wait until the next repaint.
+NOTE: this should not be required if you are using the MinvioApp.
+
+    bd.drawText("repaint", 20, 40);
+    bd.repaint(30);
+
+***
+
 # Drawing Primitives
 
 ***
-## drawPoint()
+
+### drawPoint()
 
 drawPoint() - draw a pixel to the screen using the current colour.
 
@@ -54,7 +78,7 @@ drawPoint() - draw a pixel to the screen using the current colour.
 # Text & Font
 
 
-## drawText()
+### drawText()
 
 ![](https://github.com/nickd3000/minvio/blob/master/docs/wiki/drawText.png)
 
@@ -101,25 +125,3 @@ You could write something like this to output all the font names to the java ter
 ***
 
 
-
-## close()
-
-![](https://github.com/nickd3000/minvio/blob/master/docs/wiki/close.png)
-
-Close the application.
-
-    bd.close();
-
-***
-
-## repaint()
-
-![](https://github.com/nickd3000/minvio/blob/master/docs/wiki/repaint.png)
-
-Repaint causes anything drawn this frame to be updated and made visible. The FPS parameter controls how long to wait until the next repaint.
-NOTE: this should not be required if you are using the MinvioApp.
-
-    bd.drawText("repaint", 20, 40);
-    bd.repaint(30);
-
-***
