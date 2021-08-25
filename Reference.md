@@ -76,6 +76,60 @@ drawPoint() - draw a pixel to the screen using the current colour.
     bd.drawPoint(point);
     bd.drawPoint(120, 120);
 
+***
+
+### drawLine()
+
+drawPoint() - draw a 1 pixel wide line in the current draw colour.
+
+![Image Minvio example CubeWave](https://github.com/nickd3000/minvio/blob/master/docs/wiki/drawLine.png)
+
+    bd.drawLine(20, 20, 160, 160);
+    bd.drawLine(20.0, 100.0, 160, 160);
+
+***
+
+Two point objects can be used as the start and end of the line:
+
+![Image Minvio example CubeWave](https://github.com/nickd3000/minvio/blob/master/docs/wiki/drawLine_b.png)
+
+    Point p1 = new Point(10, 10);
+    Point p2 = new Point(100, 100);
+    bd.drawLine(p1, p2);
+
+***
+
+The thickness of the line can be specified:
+
+![Image Minvio example CubeWave](https://github.com/nickd3000/minvio/blob/master/docs/wiki/drawLine_thickness.png)
+
+    Point p1 = new Point(10, 10);
+    Point p2 = new Point(100, 100);
+    bd.drawLine(p1, p2, 3);
+
+    bd.drawLine(130, 60, 20, 100, 5);
+
+***
+
+### drawRect()
+
+Draw the border of a rectangle in the current draw colour.
+
+![Image Minvio example CubeWave](https://github.com/nickd3000/minvio/blob/master/docs/wiki/drawRect.png)
+
+    bd.drawRect(50, 50, 100, 100);
+
+***
+
+### drawFilledRect()
+
+Draw a solid rectangle in the current draw colour.
+
+![Image Minvio example CubeWave](https://github.com/nickd3000/minvio/blob/master/docs/wiki/drawFilledRect.png)
+
+    bd.drawFilledRect(50, 50, 100, 100);
+
+***
 
 # Text & Font
 
