@@ -1,7 +1,7 @@
-# Color
+# Color & Display
 
 ***
-## getDistinctColor()
+### getDistinctColor()
 
 getDistinctColor() is a convenience utility to generate a set of colours that are different from each other - for example if you were drawing a graph that needed some different colours, you could obtain them from this function.
 
@@ -13,8 +13,41 @@ getDistinctColor() is a convenience utility to generate a set of colours that ar
     bd.setDrawColor(bd.getDistinctColor(16, 0.2));
     bd.drawFilledRect(100, 50, 50, 100);
 
+### getDisplaySize() / getWidth() / getHeight()
+
+Retrieve the size of the app window.
+
+![Image Minvio example CubeWave](https://github.com/nickd3000/minvio/blob/master/docs/wiki/getDisplaySize.png)
+
+    Point displaySize = bd.getDisplaySize();
+    bd.drawText("width=" + displaySize.x, 20, 40);
+    bd.drawText("height=" + displaySize.y, 20, 70);
+
+The width can be retrieved on it's own:
+
+    int width = bd.getWidth();
+    bd.drawText("width=" + width, 20, 40);
+
+And the height:
+
+    int height = bd.getHeight();
+    bd.drawText("height=" + height, 20, 40);
+
+***
 
 # Drawing Primitives
+
+***
+## drawPoint()
+
+drawPoint() - draw a pixel to the screen using the current colour.
+
+![Image Minvio example CubeWave](https://github.com/nickd3000/minvio/blob/master/docs/wiki/drawPoint.png)
+
+    Point point = new Point(80, 80);
+
+    bd.drawPoint(point);
+    bd.drawPoint(120, 120);
 
 
 # Text & Font
@@ -66,27 +99,7 @@ You could write something like this to output all the font names to the java ter
 
 ***
 
-## getDisplaySize() / getWidth() / getHeight()
 
-Retrieve the size of the app window.
-
-![Image Minvio example CubeWave](https://github.com/nickd3000/minvio/blob/master/docs/wiki/getDisplaySize.png)
-
-    Point displaySize = bd.getDisplaySize();
-    bd.drawText("width=" + displaySize.x, 20, 40);
-    bd.drawText("height=" + displaySize.y, 20, 70);
-
-The width can be retrieved on it's own:
-
-    int width = bd.getWidth();
-    bd.drawText("width=" + width, 20, 40);
-
-And the height:
-
-    int height = bd.getHeight();
-    bd.drawText("height=" + height, 20, 40);
-
-***
 
 ## close()
 
