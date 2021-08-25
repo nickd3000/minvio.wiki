@@ -13,6 +13,8 @@ getDistinctColor() is a convenience utility to generate a set of colours that ar
     bd.setDrawColor(bd.getDistinctColor(16, 0.2));
     bd.drawFilledRect(100, 50, 50, 100);
 
+***
+
 ### getDisplaySize() 
 ### getWidth() / getHeight()
 
