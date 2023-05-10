@@ -2,15 +2,15 @@
 
 ### BasicDisplay
 The core of Minvio is the BasicDisplay class, creating an instance of this causes a window to be created and exposes drawing and input functionality.
-
+``` java
     BasicDisplay bd = new BasicDisplayAwt(200, 200);
+```
 
 ### Operating Modes
 Minvio has two basic ways of working, you can either extend the MinvioApp class and let the main loop and timing get handled for you, or you can handle the timing yourself and just create an instance of BasicDisplay.
 
 ### Simple Drawing Functions
 ``` java
-BasicDisplay bd;
 bd.cls(Color.lightGray);            // Clear the display to lightGray.
 bd.setDrawColor(Color.WHITE);       // Set draw colour to white.
 bd.drawFilledRect(75, 75, 50, 50);  // Draw A filled rectangle
